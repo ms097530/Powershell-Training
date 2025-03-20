@@ -1,0 +1,1 @@
+Write-Host "Today's date is: $(Get-Date -Format "dddd, MMMM dd, yyyy")"
