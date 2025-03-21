@@ -42,7 +42,7 @@ function Move-FileToCategory($file, $category) {
     Move-Item -Path $file -Destination $destinationFolder -WhatIf
 }
 
-$files = @("moveme.txt", "moveme.mp3", "moveme.wav", "moveme.aspx.vb", "dontmoveme.exe", 'test', 'random.txt')
+$files = @("moveme.txt", "moveme.mp3", "moveme.wav", "moveme.aspx.vb", "dontmoveme.exe", 'test', 'random.txt', '.git_test')
 $numMovedFiles, $numProcessedInputs = 0
 $extensionList = [System.Collections.ArrayList]::new()
 
