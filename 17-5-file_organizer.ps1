@@ -45,5 +45,11 @@ foreach ($file in $files) {
     $path = $root + "\" + $file
     # Leverage string Split overload to split the string only into two
     $extension = "." + (Get-Item $path).Name.Split(".", 2)[1]
-    Move-FileToCategory -file $path -category $categoryMap[$extension]
+
+    if ($categoryMap.ContainsKey($extension)) {
+        Move-FileToCategory -file $path -category $categoryMap[$extension]
+    }
+    else {
+        Write-Host "No category found for file: $file" -ForegroundColor Red
+    }
 }
