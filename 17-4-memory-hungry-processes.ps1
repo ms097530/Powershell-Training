@@ -6,6 +6,7 @@ $allProcesses = [System.Collections.ArrayList]::new(
 )                   
 
 # Create custom property named MemoryMB that converts WorkingSet64 to MB then output the name and MemoryMB in list format, sorted from most memory hungry to least
+# ? NOTE: Sort-Object converts the ArrayList to an Array, so we lose the ArrayList functionality; to convert back to ArrayList, use [System.Collections.ArrayList]::new()
 $highMemoryProcesses | Select-Object -Property Name, @{Name = "MemoryMB"; Expression = { [math]::Round($_.WorkingSet64 / 1MB, 2) } } | Sort-Object -Property MemoryMB -Descending | Format-List Name, MemoryMB
 
 # Output total memory usage of high memory processes
