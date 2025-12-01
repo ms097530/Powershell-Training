@@ -34,12 +34,13 @@ function Move-FileToCategory($file, $category) {
     # Construct the path for the destination folder
     $destinationFolder = "$root\$category"
     # Create the destination folder if it does not exist
+    # [void] supresses output of New-Item
     if (-not (Test-Path $destinationFolder)) {
-        New-Item -ItemType Directory -Path  $destinationFolder | Out-Null
+        [void](New-Item -ItemType Directory -Path  $destinationFolder -whatif -ErrorAction Stop)
     }
     Write-Information "Destination: $destinationFolder" -InformationAction Continue
     # Move the file to the destination folder
-    Move-Item -Path $file -Destination $destinationFolder -WhatIf
+    Move-Item -Path $file -Destination $destinationFolder -WhatIf -ErrorAction Continue
 }
 
 $files = @("moveme.txt", "moveme.mp3", "moveme.wav", "moveme.aspx.vb", "dontmoveme.exe", 'test', 'random.txt', '.git_test')
