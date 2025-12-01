@@ -1,0 +1,4 @@
+: Failed to create backup folder at Backups. Error: test
+: Failed to copy file from ImportantApp\settings.txt to Backups\settings_20251201_094426.txt. Error: Simulated copy failure
+: Failed to copy file from ImportantApp\settings.txt to Backups\settings_20251201_094719.txt. Error: Simulated copy failure
+: Failed to copy file from ImportantApp\settings.txt to Backups\settings_20251201_094740.txt. Error: Simulated copy failure
