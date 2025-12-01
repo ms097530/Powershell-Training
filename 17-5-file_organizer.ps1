@@ -1,4 +1,4 @@
-# Define a hastable mapping file extensions to categories
+# Define a hashtable mapping file extensions to categories
 # This allows for easy categorization of files based on their extensions
 # The key is the file extension and the value is the category
 $categoryMap = @{
