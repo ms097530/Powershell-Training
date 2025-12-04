@@ -1,0 +1,154 @@
+======== Error Logged on 2025-12-02 10:52:15 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 10:54:08 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:26:48 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:27:10 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:29:15 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:29:52 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:31:01 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:31:51 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:32:33 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:33:07 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
+======== Error Logged on 2025-12-02 11:33:13 ========
+Custom Message:   Failed to create directory: badpath\Documents
+Error Message:    Simulated error: Unable to create directory at badpath\Documents
+Error Type:       System.Management.Automation.RuntimeException
+Script Line:      42
+Script Name:      C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1
+Invocation Name:  
+Position Message: At C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1:42 char:13
++             throw "Simulated error: Unable to create directory at $de ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Stack Trace:      at Move-FileToCategory, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 42
+at <ScriptBlock>, C:\Users\mikew\OneDrive\Documents\Coding\SCRIPTS\Powershell\Udemy course\20-2-file-organizer_error-logging.ps1: line 66
+at <ScriptBlock>, <No file>: line 1
+===========================================================================
